@@ -3,20 +3,20 @@
 Graphic designer who crafts memorable visual identities that help businesses grow and stand out in today's digital world.
 
 ## About Me
-A brief introduction about yourself, your design philosophy, years of experience, and what makes your work unique.
+A graphic designer whose mission is to turn ideas into impactful visual identities. My designs help businesses attract customers strengthen their online presence and grow successfully.
 
 ## Services
-- **Branding & Identity Design** - Logos, brand guidelines, visual systems
-- **Web Design** - UI/UX design, web graphics
+- **Branding & Identity Design** - Logos, brand guidelines, flyers.
 - **Print Design** - Posters, brochures, packaging
-- **Other services** - Add any specialties
+- **Other services** - Presentations and banners.
 
 ## Featured Work
-### Project Name 1
-Brief description of the project, your role, and the impact.
+### A logo design 
+Helps businesses communicate their identity.
 [View Project](#) | [Live Demo](#)
 
-### Project Name 2
+### Poster
+To describe what occasion is or what is being done.
 Description and links...
 
 ## Skills
